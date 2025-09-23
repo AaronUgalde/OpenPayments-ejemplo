@@ -16,11 +16,11 @@ import {
 import Readline from "readline";
 
 (async () => {
-    const client = await createAuthenticatedClient({
-        walletAddressUrl: "https://ilp.interledger-test.dev/mvr-huron", // Make sure the wallet address starts with https:// (not $), and has no trailing slashes
-        privateKey: "private.key",
-        keyId: "68250bdc-23d8-4d5a-89fb-c850c1be3d9c",
-    });
+            const client = await createAuthenticatedClient({
+                walletAddressUrl: "https://ilp.interledger-test.dev/memory-leaks",
+                privateKey: "private.key",
+                keyId: "16d89d13-73c5-4cfd-a16b-e3e9ca9bce80"
+            });
 
     const sendingWalletAddress = await client.walletAddress.get({
         url: "https://ilp.interledger-test.dev/bob-huron", // Make sure the wallet address starts with https:// (not $)
